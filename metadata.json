@@ -1,0 +1,6 @@
+{
+  "name": "CodePath",
+  "description": "A premium, modern SaaS-style placement preparation platform for computer science students with gamified learning, interactive DSA roadmaps, a practice hub, AI mentor simulator, and elegant performance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
